@@ -146,7 +146,7 @@ Réponds de manière claire, pédagogique et précise.
                 model=MISTRAL_MODEL,
                 messages=messages,
                 temperature=0.2,
-                max_tokens=1024,
+                max_tokens=4096,
             ) as stream:
                 for chunk in stream:
                     delta = chunk.data.choices[0].delta.content

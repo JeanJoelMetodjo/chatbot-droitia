@@ -18,7 +18,7 @@ def get_mistral_client() -> Mistral:
     if not MISTRAL_API_KEY:
         raise ValueError(
             "Clé API Mistral manquante.\n"
-            "👉 Ajoute MISTRAL_API_KEY dans ton fichier .env"
+            " Ajoute MISTRAL_API_KEY dans ton fichier .env"
         )
     return Mistral(api_key=MISTRAL_API_KEY)
 
@@ -83,7 +83,7 @@ Réponds de manière claire, pédagogique et précise en te basant sur le contex
         model=MISTRAL_MODEL,
         messages=messages,
         temperature=0.2,
-        max_tokens=1024,
+        max_tokens=4096,
     )
 
     return response.choices[0].message.content

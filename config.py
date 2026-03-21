@@ -26,4 +26,4 @@ TOP_K_RESULTS = 4   # Nombre de chunks retournés par la recherche
 
 # ─── API ──────────────────────────────────────────────────────────────────────
 API_HOST = "0.0.0.0"
-API_PORT = 8000
+API_PORT = 8001
