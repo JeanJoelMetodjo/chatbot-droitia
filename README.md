@@ -1,10 +1,10 @@
-# 🇧🇯 Chatbot Juridique Bénin — API REST
+#  Chatbot  — API REST
 
 > API REST d'un chatbot spécialisé en droit pénal béninois, basé sur une architecture **RAG (Retrieval-Augmented Generation)** combinant **FAISS**, **Mistral AI** et **FastAPI**.
 
 ---
 
-## 📖 Description
+##  Description
 
 Le **Chatbot Juridique Bénin** est un assistant intelligent conçu pour aider les citoyens béninois à mieux comprendre leurs droits et obligations en matière de droit pénal. Il répond aux questions juridiques en s'appuyant exclusivement sur les textes de loi béninois indexés dans une base vectorielle FAISS.
 
@@ -12,7 +12,7 @@ Ce projet constitue le module **chatbot** d'une plateforme interactive de sensib
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 chatbot-juridique-benin/
@@ -36,7 +36,7 @@ chatbot-juridique-benin/
 
 ---
 
-## ⚙️ Fonctionnement (RAG)
+##  Fonctionnement (RAG)
 
 ```
 Utilisateur pose une question
@@ -52,7 +52,7 @@ Réponse + sources retournées au client
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 ### Prérequis
 - Python 3.10+
@@ -60,13 +60,11 @@ Réponse + sources retournées au client
 
 ### Étapes
 
-**1. Cloner le projet**
-```bash
-git clone https://github.com/ton-repo/chatbot-juridique-benin.git
-cd chatbot-juridique-benin
-```
+1. Cloner le projet
 
-**2. Créer et activer l'environnement virtuel**
+
+
+2. Créer et activer l'environnement virtuel
 ```bash
 # Windows
 python -m venv venv
@@ -77,13 +75,13 @@ python -m venv venv
 source venv/bin/activate
 ```
 
-**3. Installer les dépendances**
+3. Installer les dépendances
 ```bash
 pip install -r requirements.txt
 pip install -U langchain-huggingface langchain-text-splitters
 ```
 
-**4. Configurer les variables d'environnement**
+4. Configurer les variables d'environnement
 ```bash
 cp .env.example .env
 ```
@@ -92,7 +90,7 @@ Ouvre `.env` et renseigne ta clé API :
 MISTRAL_API_KEY=ta_clé_api_mistral
 ```
 
-**5. Ajouter les PDFs juridiques**
+5. Ajouter les PDFs juridiques
 
 Place tes fichiers PDF dans le dossier `data/` :
 ```
@@ -101,32 +99,31 @@ data/
 ├── Code_Procedure_Penale.pdf
 └── autres_lois.pdf
 ```
-
-**6. Lancer l'ingestion des documents**
+*6. Lancer l'ingestion des documents
 ```bash
 python -m chatbot.ingest
 ```
 Tu devrais voir :
 ```
-✅ X pages chargées depuis X fichier(s).
-✅ X chunks créés.
-✅ Index FAISS sauvegardé.
-🎉 Ingestion terminée !
+ X pages chargées depuis X fichier(s).
+ X chunks créés.
+ Index FAISS sauvegardé.
+ Ingestion terminée !
 ```
 
-**7. Lancer le serveur**
+7. Lancer le serveur
 ```bash
 python main.py
 ```
 ```
-✅ Index FAISS chargé avec succès.
-✅ Serveur prêt !
-INFO: Uvicorn running on http://0.0.0.0:8000
+ Index FAISS chargé avec succès.
+ Serveur prêt !
+
 ```
 
 ---
 
-## 🔗 Endpoints
+##  Endpoints
 
 | Méthode | Endpoint | Description |
 |---|---|---|
@@ -138,7 +135,7 @@ INFO: Uvicorn running on http://0.0.0.0:8000
 
 ---
 
-## 📡 Utilisation de l'API
+##  Utilisation de l'API
 
 ### POST `/api/v1/chat`
 
@@ -202,7 +199,7 @@ INFO: Uvicorn running on http://0.0.0.0:8000
 
 ---
 
-## 📚 Documentation interactive
+##  Documentation interactive
 
 Une fois le serveur lancé, accède à la documentation Swagger :
 
@@ -212,7 +209,7 @@ http://localhost:8000/docs
 
 ---
 
-## 🧠 Technologies utilisées
+##  Technologies utilisées
 
 | Technologie | Rôle |
 |---|---|
