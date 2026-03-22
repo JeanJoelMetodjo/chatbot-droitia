@@ -10,6 +10,10 @@ from contextlib import asynccontextmanager
 
 from routes import router, init_services
 
+import asyncio
+
+from config import API_HOST, API_PORT
+import os
 
 # ─── Cycle de vie ─────────────────────────────────────────────────────────────
 
