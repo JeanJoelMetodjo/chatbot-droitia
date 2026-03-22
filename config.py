@@ -26,4 +26,5 @@ TOP_K_RESULTS = 4   # Nombre de chunks retournés par la recherche
 
 # ─── API ──────────────────────────────────────────────────────────────────────
 API_HOST = "0.0.0.0"
-API_PORT = 8001
+# API_PORT = 8001
+API_PORT = int(os.getenv("PORT", 8001))
