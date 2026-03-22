@@ -1,6 +1,6 @@
 """
 main.py
--------
+
 Point d'entrée principal de l'API chatbot juridique béninois.
 """
 
@@ -70,11 +70,10 @@ async def root():
 
 if __name__ == "__main__":
     import uvicorn
-    from config import API_HOST, API_PORT
-
+    port = int(os.getenv("PORT", 8000))
     uvicorn.run(
         "main:app",
-        host=API_HOST,
-        port=API_PORT,
-        reload=True,
+        host="0.0.0.0",
+        port=port,
+        reload=False,
     )
